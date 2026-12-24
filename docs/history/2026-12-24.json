@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T19:19:12.533Z",
+ "generatedAt": "2026-12-24T23:38:44.089Z",
  "universe": 405,
  "scanned": 24,
  "results": [
@@ -8,11 +8,11 @@
    "time": 1798129800,
    "level": "e8",
    "levelVal": 36.91,
-   "levelDistATR": 0.252,
+   "levelDistATR": 0.254,
    "entry": 37.59,
    "rawLow": 37.57,
    "payUp": 0.02,
-   "trigLoose": 0.081,
+   "trigLoose": 0.082,
    "score": 5.5,
    "nv4": 7,
    "slope50": 2.44,
@@ -22,7 +22,7 @@
    "reasons": [
     "champion weighted score = 5.50 (raw signal sum, not nV4)",
     "nV4 (0-9 grading scale) = 7",
-    "trigLoose (bar range / daily ATR) = 0.081",
+    "trigLoose (bar range / daily ATR) = 0.082",
     "PASS via base path: trig<=0.15 & score>=1",
     "Path B failed: score 5.50 < 10",
     "PASS via Path C (shakeout): wick>=0.5, closeLoc>=0.5, score>=4, trig<=0.25",
@@ -166,7 +166,7 @@
    "entry": 152.75,
    "rawLow": 152.69,
    "payUp": 0.06,
-   "trigLoose": 0.095,
+   "trigLoose": 0.096,
    "score": 3.5,
    "nv4": 3,
    "slope50": 0.43,
@@ -176,7 +176,7 @@
    "reasons": [
     "champion weighted score = 3.50 (raw signal sum, not nV4)",
     "nV4 (0-9 grading scale) = 3",
-    "trigLoose (bar range / daily ATR) = 0.095",
+    "trigLoose (bar range / daily ATR) = 0.096",
     "PASS via base path: trig<=0.15 & score>=1",
     "Path B failed: score 3.50 < 10",
     "WAITING: has not yet broken above trigger high 152.69 -- not a live signal until it does"
@@ -437,7 +437,7 @@
    "time": 1798131600,
    "level": "ws8",
    "levelVal": 186.13,
-   "levelDistATR": 0.246,
+   "levelDistATR": 0.245,
    "entry": 187.65,
    "rawLow": 187.57,
    "payUp": 0.08,
